@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoological park</title>
+
+<style>
+  
+  body{
+    font-family: 'Times New Roman', Times, serif;
+    background: aliceblue;
+    padding: 30px;
+  }
+
+  h1{
+    color: red;
+  }
+
+  #zoo{
+    font-variant: small-caps;
+    border:solid black 2px;
+  }
+
+  .zone{
+    margin:6px 0;
+    background-color:blue;
+  }
+
+  button{
+    border:none;
+    padding: 90px;
+    cursor:pointer;
+  }
+
+
+
+</style>
+
+
+</head>
+<body>
+
+    <h1>My Zoo</h1>
+    <p>Use javascript and DOM to add animals to the cage</p>
+
+    <div id="zoo">
+        <div class="zoo">Zone1: <span id="zoo1"></span></div>
+        <div class="zoo">Zone2: <span id="zoo2"></span></div>
+        <div class="zoo">Zone3: <span id="zoo3"></span></div>
+        <div class="zoo">Total animals: <span id="zoo4"></span></div>
+
+    <button on click="open zoo()" >Open up!</button>
+    <p id="Zoo Status"></p>
+<script>
+  document.getElementById("zoo1").innerHTML="Lion";
+  document.getElementById("zoo2").innerHTML = "Bear";
+  document.getElementById("zoo3").innerHTML = "Owl";
+  document.getElementById("zoo4").innerHTML = "3";
+  document.getElementById("zoo").style.backgroundColor="yellow";
+  document.getElementById("Zoo Status").innerHTML = documeny.title + "Is open" ;
+
+
+  </script>
+
+</body>
+
+
+</html>
